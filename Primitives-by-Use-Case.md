@@ -9,6 +9,7 @@
 | Sign-in         | WS-Federation | Redirect + POST                               | No         | Yes             | Yes      |
 | Sign-out        | OIDC          | RP-Initiated Logout                           | No         | Yes             | Yes      |
 | Sign-out        | OIDC          | Front-Channel Logout                          | Yes        | Yes             | No       |
+| Sign-out        | OIDC          | Back-Channel Logout                           | No         | No              | No       |
 | Sign-out        | OIDC          | Session Management                            | Yes        | No              | No       |
 | Sign-out        | SAML 2.0      | Single Log Out (SLO)                          | Maybe      | Yes             | Yes      |
 | Token Retrieval | OAuth 2.0     | Code flow                                     | No         | Yes             | Yes      |
