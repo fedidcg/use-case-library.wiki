@@ -1,12 +1,13 @@
-| Proposed Solution                | RP Impact | IdP Impact | User Impact | Deployment Complexity | Browser Compat | Additional Notes |
-| -------------------------------- | --------- | ---------- | ----------- | --------------------- | -------------- | ---------------- |
-| OIDC Backchannel Logout          |           |            |             |                       |                |                  |
-| OpenID Shared Signals and Events |           |            |             |                       |                |                  |
-| Storage Access API               |           |            |             |                       |                |                  |
-| Federated Credentials Management |           |            |             |                       |                |                  |
-| First Party Sets                 |           |            |             |                       |                |                  |
-| Login Status API                 |           |            |             |                       |                |                  |
-| CHIPS                            |           |            |             |                       |                |                  |
-| Administrative controls          |           |            |             |                       |                |                  |
-| End user controls                |           |            |             |                       |                |                  |
-| Do nothing                       |           |            |             |                       |                |                  |
+| Proposed Solution                         | RP Impact            | IdP Impact                        | User Impact                             | Privacy Impact               | Chrome        | Edge         | Safari     | Firefox       | Notes             |
+| ----------------------------------------- | -------------------- | --------------------------------- | --------------------------------------- | ---------------------------- | ------------- | ------------ | ---------- | ------------- | ----------------- |
+| OIDC Backchannel Logout                   | net new development  | net new development               | none                                    | changes                      | no impact     |              |            |               |                   |
+| OpenID Shared Signals and Events          | net new development  | net new development               | none                                    | changes slightly             | no impact     |              |            |               |                   |
+| Storage Access API                        | must change          | none                              | prompt per RP on logout on IdP          | improved                     | not favorable | supported    | supported  | supported     |                   |
+| Storage Access API w/ Forward Declaration | some changes         | changes                           | single prompt                           | improved                     | not favorable | favorable    | interested | no signal     |                   |
+| Federated Credentials Management          | none                 | changes                           | prompt per RP on login                  | improved                     | dev trial     | interested   | no signal  | no signal     |                   |
+| First Party Sets (same set)               | hosting metadata     | hosting metadata                  | none                                    | changes                      | origin trial  | origin trial | interested | not favorable | limited use cases |
+| Login Status API                          | small change         | small change                      | none                                    | no change                    | no signal     | no signal    | favorable  | no signal     |                   |
+| CHIPS                                     |                      |                                   |                                         |                              |               |              |            |               |                   |
+| Administrative controls                   | none                 | none                              | none                                    | needs discussion             | supported     | supported    | ?          | ?             | limited use cases |
+| End user controls                         | none                 | none                              | understand and make change              | impact beyond use case       | tbd           | tbd          | tbd        | tbd           |                   |
+| Do nothing                                | user stays logged in | can't notify RP of session change | confusion, unintentional account access | unintentional account access | n/a           | n/a          | n/a        | n/a           |                   |
