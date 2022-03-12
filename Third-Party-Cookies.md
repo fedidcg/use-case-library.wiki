@@ -1,1 +1,1 @@
-sdfsd
+[[OIDC-Front-Channel-Logout]]
