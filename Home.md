@@ -1,4 +1,4 @@
-# [[Primitives-by-Use-Case]]
+[[Breakdown of primitives by use case|Primitives-by-Use-Case]]
 
 # Browser Changes
 ## Third Party Cookies
