@@ -1,1 +1,1 @@
-[[OIDC-Front-Channel-Logout|OIDC Front Channel Logout]]
+[[OIDC Front Channel Logout|OIDC-Front-Channel-Logout]]
