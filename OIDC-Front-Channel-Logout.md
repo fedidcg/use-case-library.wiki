@@ -1,3 +1,6 @@
+OIDC front-channel logout may, in some scenarios, use third-party cookies. In those cases, there are a variety of options for how to adapt your site as third-party cookies are phased out.
+
+
 | Proposed Solution                         | RP Impact            | IdP Impact                        | User Impact                             | Privacy Impact               | Chrome        | Edge         | Safari     | Firefox       | Notes             |
 | ----------------------------------------- | -------------------- | --------------------------------- | --------------------------------------- | ---------------------------- | ------------- | ------------ | ---------- | ------------- | ----------------- |
 | OIDC Backchannel Logout                   | net new development  | net new development               | none                                    | changes                      | no impact     |              |            |               |                   |
