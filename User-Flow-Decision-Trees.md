@@ -1,4 +1,11 @@
 Here are the latest versions of the decision trees:
 
-[Federated Login for OIDC / Oauth authorization code flow](https://github.com/fedidcg/use-case-library/blob/87d5de353da6b255c19a7ad30cfad6de5113ff8b/decision_tree_flows/Federated%20Login%20OIDC%20Oauth2%20Auth%20Code%20Flow.jpg)
+[Federated Login for OIDC / Oauth authorization code flow](https://github.com/fedidcg/use-case-library/blob/main/decision_tree_flows/Federated%20Login%20OIDC%20Oauth2%20Auth%20Code%20Flow.png)
+
+[Federated Login for OIDC / Oauth authorization code flow as it stands today](https://github.com/fedidcg/use-case-library/blob/main/decision_tree_flows/Federated%20Login%20OIDC%20Oauth2%20Auth%20Code%20Flow%20TODAY.png)
+
+[Federated Login for OIDC / Oauth hybrid flow](https://github.com/fedidcg/use-case-library/blob/main/decision_tree_flows/Federated%20Login%20OIDC%20Oauth2%20Hybrid%20Flow.png)
+
+[Federated Login for OIDC / Oauth implicit flow](https://github.com/fedidcg/use-case-library/blob/main/decision_tree_flows/Federated%20Login%20OIDC%20Oauth2%20Implicit%20Flow.png)
+
 
