@@ -8,4 +8,5 @@ Here are the latest versions of the decision trees:
 
 [Federated Login for OIDC / Oauth implicit flow](https://github.com/fedidcg/use-case-library/blob/main/decision_tree_flows/Federated%20Login%20OIDC%20Oauth2%20Implicit%20Flow.png)
 
+[Federated Login for SAML flow](https://github.com/fedidcg/use-case-library/blob/main/decision_tree_flows/Federated%20Login%20SAML%20Flow.png)
 
